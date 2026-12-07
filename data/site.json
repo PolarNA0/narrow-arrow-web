@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:08:48.117Z",
+  "generatedAt": "2026-12-07T23:55:54.631Z",
   "event": {
     "name": "NACW — Narrow Arrow Country Wars",
     "season": null,
@@ -3114,7 +3114,7 @@
       "motw": null,
       "releasedAt": "2026-11-30T15:40:00Z",
       "closesAt": "2026-12-07T15:40:00Z",
-      "status": "open",
+      "status": "closed",
       "locked": false,
       "lockedAt": null,
       "source": "live",
@@ -3236,7 +3236,7 @@
       "closesAt": "2026-12-07T15:40:00Z",
       "releasedAt": "2026-11-30T15:40:00Z",
       "locked": false,
-      "status": "open",
+      "status": "closed",
       "pointsTotal": 40
     }
   ],
