@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:04:10.807Z",
+  "generatedAt": "2026-12-15T23:35:26.588Z",
   "event": {
     "name": "NACW — Narrow Arrow Country Wars",
     "season": null,
@@ -388,26 +388,13 @@
           "counted": false
         },
         {
-          "username": "sqm",
-          "time": 12.967,
-          "runId": 1612023,
-          "createdAt": "2026-11-29T18:59:49.669Z",
-          "arrow": "energy arrow",
-          "rank": 24,
-          "position": 24,
-          "tied": false,
-          "placement": 0,
-          "points": 0,
-          "counted": false
-        },
-        {
           "username": "cuocamule",
           "time": 13.013,
           "runId": 1651727,
           "createdAt": "2026-12-04T12:39:00.181Z",
           "arrow": "energy arrow",
-          "rank": 25,
-          "position": 25,
+          "rank": 24,
+          "position": 24,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -419,8 +406,8 @@
           "runId": 1612954,
           "createdAt": "2026-11-29T19:25:37.552Z",
           "arrow": "energy arrow",
-          "rank": 26,
-          "position": 26,
+          "rank": 25,
+          "position": 25,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -432,8 +419,8 @@
           "runId": 1644113,
           "createdAt": "2026-12-03T14:29:38.782Z",
           "arrow": "energy arrow",
-          "rank": 27,
-          "position": 27,
+          "rank": 26,
+          "position": 26,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -445,8 +432,8 @@
           "runId": 1614036,
           "createdAt": "2026-11-29T20:13:43.760Z",
           "arrow": "energy arrow",
-          "rank": 28,
-          "position": 28,
+          "rank": 27,
+          "position": 27,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -458,8 +445,8 @@
           "runId": 1651099,
           "createdAt": "2026-12-04T10:28:03.428Z",
           "arrow": "energy arrow",
-          "rank": 29,
-          "position": 29,
+          "rank": 28,
+          "position": 28,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -471,8 +458,8 @@
           "runId": 1621815,
           "createdAt": "2026-11-30T17:33:00.322Z",
           "arrow": "energy arrow",
-          "rank": 30,
-          "position": 30,
+          "rank": 29,
+          "position": 29,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -484,8 +471,8 @@
           "runId": 1624869,
           "createdAt": "2026-11-30T21:16:35.332Z",
           "arrow": "energy arrow",
-          "rank": 31,
-          "position": 31,
+          "rank": 30,
+          "position": 30,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -497,8 +484,8 @@
           "runId": 1634586,
           "createdAt": "2026-12-02T00:35:15.606Z",
           "arrow": "energy arrow",
-          "rank": 32,
-          "position": 32,
+          "rank": 31,
+          "position": 31,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -510,8 +497,8 @@
           "runId": 1630275,
           "createdAt": "2026-12-01T15:33:09.494Z",
           "arrow": "energy arrow",
-          "rank": 33,
-          "position": 33,
+          "rank": 32,
+          "position": 32,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -523,8 +510,8 @@
           "runId": 1634620,
           "createdAt": "2026-12-02T02:01:56.663Z",
           "arrow": "energy arrow",
-          "rank": 34,
-          "position": 34,
+          "rank": 33,
+          "position": 33,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -536,8 +523,8 @@
           "runId": 1647976,
           "createdAt": "2026-12-03T20:32:46.239Z",
           "arrow": "energy arrow",
-          "rank": 35,
-          "position": 35,
+          "rank": 34,
+          "position": 34,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -549,8 +536,8 @@
           "runId": 1618457,
           "createdAt": "2026-11-30T11:52:53.352Z",
           "arrow": "energy arrow",
-          "rank": 36,
-          "position": 36,
+          "rank": 35,
+          "position": 35,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -562,8 +549,8 @@
           "runId": 1637268,
           "createdAt": "2026-12-02T12:54:49.426Z",
           "arrow": "energy arrow",
-          "rank": 37,
-          "position": 37,
+          "rank": 36,
+          "position": 36,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -575,8 +562,8 @@
           "runId": 1640903,
           "createdAt": "2026-12-02T20:37:49.420Z",
           "arrow": "narrow arrow",
-          "rank": 38,
-          "position": 38,
+          "rank": 37,
+          "position": 37,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -588,8 +575,8 @@
           "runId": 1674680,
           "createdAt": "2026-12-06T13:39:40.388Z",
           "arrow": "energy arrow",
-          "rank": 39,
-          "position": 39,
+          "rank": 38,
+          "position": 38,
           "tied": false,
           "placement": 0,
           "points": 0,
@@ -3977,16 +3964,10 @@
       {
         "name": "sqm",
         "points": 1,
-        "finishes": 4,
+        "finishes": 3,
         "wins": 0,
-        "bestTime": 12.967,
+        "bestTime": 16.979,
         "maps": {
-          "B9992745": {
-            "points": 0,
-            "rank": 24,
-            "time": 12.967,
-            "counted": false
-          },
           "AF8E28F4": {
             "points": 1,
             "rank": 15,
@@ -4115,7 +4096,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 25,
+            "rank": 24,
             "time": 13.013,
             "counted": false
           }
@@ -4133,7 +4114,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 26,
+            "rank": 25,
             "time": 13.104,
             "counted": false
           },
@@ -4163,7 +4144,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 27,
+            "rank": 26,
             "time": 13.342,
             "counted": false
           },
@@ -4193,7 +4174,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 28,
+            "rank": 27,
             "time": 13.504,
             "counted": false
           },
@@ -4259,7 +4240,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 29,
+            "rank": 28,
             "time": 14.079,
             "counted": false
           },
@@ -4289,7 +4270,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 30,
+            "rank": 29,
             "time": 14.125,
             "counted": false
           },
@@ -4313,7 +4294,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 31,
+            "rank": 30,
             "time": 14.767,
             "counted": false
           },
@@ -4355,7 +4336,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 32,
+            "rank": 31,
             "time": 15.121,
             "counted": false
           }
@@ -4373,7 +4354,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 33,
+            "rank": 32,
             "time": 15.158,
             "counted": false
           },
@@ -4433,7 +4414,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 34,
+            "rank": 33,
             "time": 15.525,
             "counted": false
           },
@@ -4463,7 +4444,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 35,
+            "rank": 34,
             "time": 15.571,
             "counted": false
           }
@@ -4499,7 +4480,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 36,
+            "rank": 35,
             "time": 16.458,
             "counted": false
           }
@@ -4631,7 +4612,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 37,
+            "rank": 36,
             "time": 18.625,
             "counted": false
           },
@@ -5873,7 +5854,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 38,
+            "rank": 37,
             "time": 27.925,
             "counted": false
           }
@@ -6395,7 +6376,7 @@
         "maps": {
           "B9992745": {
             "points": 0,
-            "rank": 39,
+            "rank": 38,
             "time": 44.442,
             "counted": false
           }
@@ -7146,16 +7127,10 @@
         {
           "name": "sqm",
           "points": 1,
-          "finishes": 4,
+          "finishes": 3,
           "wins": 0,
-          "bestTime": 12.967,
+          "bestTime": 16.979,
           "maps": {
-            "B9992745": {
-              "points": 0,
-              "rank": 24,
-              "time": 12.967,
-              "counted": false
-            },
             "AF8E28F4": {
               "points": 1,
               "rank": 15,
@@ -7308,7 +7283,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 37,
+              "rank": 36,
               "time": 18.625,
               "counted": false
             },
@@ -7428,7 +7403,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 38,
+              "rank": 37,
               "time": 27.925,
               "counted": false
             }
@@ -7668,7 +7643,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 29,
+              "rank": 28,
               "time": 14.079,
               "counted": false
             },
@@ -7716,7 +7691,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 25,
+              "rank": 24,
               "time": 13.013,
               "counted": false
             }
@@ -7824,7 +7799,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 33,
+              "rank": 32,
               "time": 15.158,
               "counted": false
             },
@@ -7896,7 +7871,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 34,
+              "rank": 33,
               "time": 15.525,
               "counted": false
             },
@@ -8232,7 +8207,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 28,
+              "rank": 27,
               "time": 13.504,
               "counted": false
             },
@@ -8448,7 +8423,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 35,
+              "rank": 34,
               "time": 15.571,
               "counted": false
             }
@@ -8538,7 +8513,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 32,
+              "rank": 31,
               "time": 15.121,
               "counted": false
             }
@@ -8574,7 +8549,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 39,
+              "rank": 38,
               "time": 44.442,
               "counted": false
             }
@@ -8736,7 +8711,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 26,
+              "rank": 25,
               "time": 13.104,
               "counted": false
             },
@@ -8796,7 +8771,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 27,
+              "rank": 26,
               "time": 13.342,
               "counted": false
             },
@@ -8826,7 +8801,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 31,
+              "rank": 30,
               "time": 14.767,
               "counted": false
             },
@@ -9132,7 +9107,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 36,
+              "rank": 35,
               "time": 16.458,
               "counted": false
             }
@@ -9276,7 +9251,7 @@
           "maps": {
             "B9992745": {
               "points": 0,
-              "rank": 30,
+              "rank": 29,
               "time": 14.125,
               "counted": false
             },
@@ -9580,7 +9555,7 @@
     },
     "totals": {
       "awarded": 520,
-      "finishers": 235,
+      "finishers": 234,
       "scoredPlayers": 23,
       "maps": 5
     }
